@@ -1,7 +1,7 @@
 Elvia, Maria, and Jon 8/31/2016
 
  * [RFP Draft](https://docs.google.com/document/d/1ZYR6_w4qTFMx1VqIy8aWzmh6cv9doHWTNcgvsMTR8Iw/edit)
- * Appendicies: (Coming)
+ * [Appendicies](https://drive.google.com/open?id=0B0SMs2rWQN5zdzdnLU5jWFF3VlE)
 
 ## Timeline
 
