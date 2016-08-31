@@ -1,9 +1,7 @@
-# AV Pilot Notes
+Elvia, Maria, and Jon 8/31/2016
 
-Elvia, Maria, and Jon 8/31.2016
-
-RFP: https://docs.google.com/document/d/1ZYR6_w4qTFMx1VqIy8aWzmh6cv9doHWTNcgvsMTR8Iw/edit
-Appendicies: 
+ * RFP: https://docs.google.com/document/d/1ZYR6_w4qTFMx1VqIy8aWzmh6cv9doHWTNcgvsMTR8Iw/edit
+ * Appendicies: (Coming)
 
 ## Timeline
 
